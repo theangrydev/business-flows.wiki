@@ -1,4 +1,3 @@
-# Migration Advice 
 The `HappyPath.happyAttempt` method that took an `Attempt<Happy>` parameter has been removed in release 9.0.0.
 
 **UPDATE**: 9.1.0 Adds the method back again, but prevents usage of any `SadPath` methods on flows created in this way. So, if you don't like the migration advice here (e.g. because you want to keep the happy methods visible at the top level), carry on using `HappyPath.happyAttempt` as you were before and use version 9.1.0 rather than 9.0.0.
