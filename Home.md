@@ -1,1 +1,1 @@
-Welcome to the business-flows wiki!
+Welcome to the Business Flows wiki!
