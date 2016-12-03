@@ -1,3 +1,1 @@
-Welcome to the Business Flows wiki!
-
-Testing
+Documentation can be found at https://theangrydev.github.io/business-flows/
